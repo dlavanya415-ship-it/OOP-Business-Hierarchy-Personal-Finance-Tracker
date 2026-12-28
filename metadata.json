@@ -1,0 +1,6 @@
+{
+  "name": "LedgerHierarchy — Personal Finance Tracker",
+  "description": "Java 21 & Maven Level 25 OOP Personal Finance Tracker with interactive 65,000-entry ledger workbench, input hygiene lab, OOP hierarchy explorer, and full repository source viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
